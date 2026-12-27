@@ -143,6 +143,10 @@ func avaliar_final(jogador: String) -> void:
 		elif jogador == "A":
 			fim_jogo("Azul\nVenceu!")
 	elif jogo.empate():
+		estado_jogo = 2
+		indicador_azul.visible = false
+		indicador_roxo.visible = false
+		label_principal.add_theme_color_override("font_color", Color.from_string("FFD700", Color.YELLOW))
 		fim_jogo("EMPATOU")
 
 func fim_jogo(resultado: String) -> void:
